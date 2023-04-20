@@ -8,6 +8,7 @@ Reducción de errores: la escritura de pruebas antes de escribir el código de p
 Mejora de la productividad: aunque el proceso de TDD puede parecer lento al principio, a largo plazo, puede mejorar la productividad. Las pruebas reducen el tiempo y el esfuerzo necesario para depurar el código y aumentan la confianza en la calidad del código.
 Comunicación efectiva: la escritura de pruebas claras y precisas ayuda a comunicar las expectativas y los requisitos del código entre el equipo de desarrollo y otros interesados en el proyecto.
 En resumen, el desarrollo basado en pruebas (TDD) es una metodología que se centra en la escritura de pruebas antes de escribir el código de producción. Esto ayuda a mejorar la calidad del código, reducir los errores y mejorar la productividad del equipo de desarrollo.
+
 Ciclo de TDD: El proceso de TDD se compone de un ciclo repetitivo de tres pasos: escribir una prueba, escribir el código de producción para pasar la prueba y refactorizar el código. Este ciclo ayuda a mantener el enfoque en las pruebas y en la calidad del código.
 Pruebas unitarias: En TDD, las pruebas se enfocan en una unidad individual de código, como una función o un método. Las pruebas deben ser pequeñas y específicas para garantizar que se centren en una funcionalidad específica.
 Beneficios de TDD: El proceso de TDD tiene varios beneficios, como mejorar la calidad del código, reducir los errores, mejorar la productividad del equipo de desarrollo y mejorar la comunicación entre el equipo de desarrollo y otros interesados en el proyecto.
